@@ -1,0 +1,12 @@
+[
+  { "key": "black-white",     "name": "Black / White",      "body": "#141414", "ink": "#f2f2ee" },
+  { "key": "black-yellow",    "name": "Black / Yellow",     "body": "#141414", "ink": "#f2c81e" },
+  { "key": "white-black",     "name": "White / Black",      "body": "#f2f0ea", "ink": "#141414" },
+  { "key": "white-red",       "name": "White / Red",        "body": "#f2f0ea", "ink": "#c8171d" },
+  { "key": "red-white",       "name": "Red / White",        "body": "#c4161c", "ink": "#f5f5f2" },
+  { "key": "coral-black",     "name": "Coral / Black",      "body": "#e65a4a", "ink": "#141414" },
+  { "key": "yellow-black",    "name": "Yellow / Black",     "body": "#f0c419", "ink": "#141414" },
+  { "key": "green-white",     "name": "Green / White",      "body": "#1f8a3c", "ink": "#f5f5f2" },
+  { "key": "blue-white",      "name": "Blue / White",       "body": "#1e3fa8", "ink": "#f5f5f2" },
+  { "key": "lightblue-white", "name": "Light Blue / White", "body": "#2f6fd0", "ink": "#f5f5f2" }
+]
